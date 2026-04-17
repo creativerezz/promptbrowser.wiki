@@ -6,7 +6,9 @@
 - [Wiki Home](https://github.com/creativerezz/promptbrowser/wiki)
 - [Issues](https://github.com/creativerezz/promptbrowser/issues)
 
-## Connect
+---
+
+## Connect with Me
 
 - [X](https://x.com/creativerezz)
 - [LinkedIn](https://linkedin.com/in/rezajafar)
